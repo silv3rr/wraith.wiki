@@ -9,7 +9,7 @@ This guide assumes that you are using pre-compiled binaries. If you are compilin
 ## Binary preparations
  * See also [wiki:GettingStarted#MakingBinaries]
  * The PackConfig syntax may have changed, please review PackConfig and update yours if necesary.
- * Download the latest [wiki:Download source code] and [wiki:Compiling Compile] or simply [wiki:Download download pre-compiled binaries] for each operating system you plan to use. (Linux/FreeBSD)
+ * Download the latest [wiki:Download source code] and [Compile](Compiling) or simply [wiki:Download download pre-compiled binaries] for each operating system you plan to use. (Linux/FreeBSD)
  * ========================= REQUIRED ==========================
  * ========================= REQUIRED ==========================
  * ========================= REQUIRED ==========================
