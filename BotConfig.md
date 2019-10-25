@@ -1,8 +1,6 @@
 There are more advanced options listed under BotConfigFull. You really do not need to worry about them though.
 
 (Lines in bold are not displayed while in the actual editor, but are presented here to help explain common questions.)
-{{{
-#!html
 
 <pre>
 # Lines beginning with # are what the preceeding line SHOULD be
@@ -32,8 +30,3 @@ botnick * +some.vhost.com 1234:1234:1234::1236
 Any number of bots can be listed here, one on each line.
 </b>
 </pre>
-
-
-}}}
-
-[[TagIt(setup)]]
