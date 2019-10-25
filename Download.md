@@ -120,4 +120,4 @@
 * The public git repository can be found on [github](http://github.com/wraith/wraith).
 
 ## Mirrors
-* [http://sourceforge.net/projects/wraithbotpack/]
+* [[http://sourceforge.net/projects/wraithbotpack/]]
