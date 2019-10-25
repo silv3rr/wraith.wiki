@@ -5,7 +5,7 @@
 * [[BotConfig]]
 * [[BotSetup]] Bot setup guide
 * [[BotnetSetup]] Setting up your botnet
-* [Compiling](http://wraith.botpack.net/wiki/Compiling) *
+* [[Compiling]]
 * [Components](http://wraith.botpack.net/wiki/Components) *
 * [CookieOps](http://wraith.botpack.net/wiki/CookieOps) Explanation *
 * [Debugging](http://wraith.botpack.net/wiki/Debugging) Debugging Guide *
