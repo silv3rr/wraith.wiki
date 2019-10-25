@@ -30,7 +30,7 @@
   * [How can I make a bot remove itself?](#how-can-i-make-a-bot-remove-itself)
   * [How come the 2nd hub does not send the userfile to the first?](#how-come-the-2nd-hub-does-not-send-the-userfile-to-the-first)
   * [My hub userfile is gone/deleted, how can I fix?](#my-hub-userfile-is-gonedeleted-how-can-i-fix)
-  * [Why can't I run command X from a leaf/hub?](#why-cant-i-run-command-x-from-a-leaf-hub)
+  * [Why can't I run command X from a leaf/hub?](#why-cant-i-run-command-x-from-a-leafhub)
   * [How do I change a bot's irc nickname?](#how-do-i-change-a-bots-irc-nickname)
   * [What do the colors mean in .bottree?](#what-do-the-colors-mean-in-bottree)
 
