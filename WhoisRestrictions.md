@@ -3,7 +3,7 @@ The feature referred to as 'whois restrictions' is similar to 'chanset +private'
 
 A very simple algorithm is used for this:
 
- * Only [wiki:PackConfig perm owners] can see perm owners.
+ * Only [[PackConfig]] perm owners] can see perm owners.
  * Only +a users can see +a users
  * Only +n users can see +n users
  * Only +m users can see +m users
