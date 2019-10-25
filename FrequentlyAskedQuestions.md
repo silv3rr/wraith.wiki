@@ -2,7 +2,7 @@
   * [When will the _next_ release be ready?](#when-will-the-next-release-be-ready)
   * [Is wraith a rootkit, DoS tool/bot, or malicious software?](#is-wraith-a-rootkit-dos-tool-bot-or-malicious-software)
   * [Does wraith support TCL?](#does-wraith-support-tcl)
-  * [Why ''wraith''?](#why-wraith)
+  * [Why _wraith_?](#why-wraith)
   * [What do you get if you multiply six by nine?](#what-do-you-get-if-you-multiply-six-by-nine)
 - [Operating](#operating)
   * [The binary won't run on 64-bit](#the-binary-won-t-run-on-64-bit)
@@ -52,7 +52,7 @@ No.
 It currently does not. It is planned to be added in 2.0.
 
 ----
-#### Why ''wraith''? 
+#### Why _wraith_? 
 The bot was started from a base of eggdrop1.6.12 and the [ghost botpack](http://ghost.botpack.net). See a definition of wraith [here](http://www.dictionary.net/wraith). The code has since evolved substantially from its eggdrop and ghost base.
 
 ----
