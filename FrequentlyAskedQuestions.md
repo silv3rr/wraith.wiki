@@ -1,6 +1,6 @@
 - [General](#general)
   * [When will the _next_ release be ready?](#when-will-the-next-release-be-ready)
-  * [Is wraith a rootkit, DoS tool/bot, or malicious software?](#is-wraith-a-rootkit-dos-tool-bot-or-malicious-software)
+  * [Is wraith a rootkit, DoS tool/bot, or malicious software?](#is-wraith-a-rootkit-dos-toolbot-or-malicious-software)
   * [Does wraith support TCL?](#does-wraith-support-tcl)
   * [Why _wraith_?](#why-wraith)
   * [What do you get if you multiply six by nine?](#what-do-you-get-if-you-multiply-six-by-nine)
