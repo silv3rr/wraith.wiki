@@ -1,4 +1,3 @@
-[[PageOutline(2,Quick Index,pullout)]]
 # Why was wraith closed source for so many years?
 (written in a present tense circa 2008 before the code was open sourced)
 
