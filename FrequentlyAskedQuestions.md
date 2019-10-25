@@ -1,3 +1,41 @@
+- [General](#general)
+  * [When will the ''next'' release be ready?](#when-will-the---next---release-be-ready-)
+  * [Is wraith a rootkit, DoS tool/bot, or malicious software?](#is-wraith-a-rootkit--dos-tool-bot--or-malicious-software-)
+  * [Does wraith support TCL?](#does-wraith-support-tcl-)
+  * [Why ''wraith''?](#why---wraith---)
+  * [What do you get if you multiply six by nine?](#what-do-you-get-if-you-multiply-six-by-nine-)
+- [Operating](#operating)
+  * [The binary won't run on 64-bit](#the-binary-won-t-run-on-64-bit)
+  * [Why do the bots punish me if I am +n or +a or a perm owner? Shouldn't those flags be exempt or there be an option to make us exempt?](#why-do-the-bots-punish-me-if-i-am--n-or--a-or-a-perm-owner--shouldn-t-those-flags-be-exempt-or-there-be-an-option-to-make-us-exempt-)
+  * [Why do bots kick people as if they were banned when they clearly are not?](#why-do-bots-kick-people-as-if-they-were-banned-when-they-clearly-are-not-)
+  * [Why do the bots flood with "!!! OVER MAXIMUM MODE QUEUE" in the partyline?](#why-do-the-bots-flood-with------over-maximum-mode-queue--in-the-partyline-)
+  * [How can I make only one or two bots join a channel?](#how-can-i-make-only-one-or-two-bots-join-a-channel-)
+  * [What does this mean? -NOTICE- :***](#what-does-this-mean---notice------)
+  * [How do I make the bots join a keyed channel?](#how-do-i-make-the-bots-join-a-keyed-channel-)
+  * [What message commands does wraith support?](#what-message-commands-does-wraith-support-)
+  * [How can I control a leaf from the hub?](#how-can-i-control-a-leaf-from-the-hub-)
+  * [What are op cookies / What are these silly bots doing unbanning so much?](#what-are-op-cookies---what-are-these-silly-bots-doing-unbanning-so-much-)
+  * [How do I get a bot to voice people or set limit?](#how-do-i-get-a-bot-to-voice-people-or-set-limit-)
+  * [What flag is needed to dcc chat?](#what-flag-is-needed-to-dcc-chat-)
+  * [How do I get a bot to accept dcc chat?](#how-do-i-get-a-bot-to-accept-dcc-chat-)
+  * [How do I DCC into a leaf?](#how-do-i-dcc-into-a-leaf-)
+  * [How do I connect to my hub?](#how-do-i-connect-to-my-hub-)
+  * [What are the best settings to secure a channel?](#what-are-the-best-settings-to-secure-a-channel-)
+  * [How do I transfer my main hub to another server?](#how-do-i-transfer-my-main-hub-to-another-server-)
+  * [Bot doesn't op itself](#bot-doesn-t-op-itself)
+  * [How can I reset an owner's password?](#how-can-i-reset-an-owner-s-password-)
+  * [How can I set the channel to ...](#how-can-i-set-the-channel-to-)
+  * [What flag does a user need to ...](#what-flag-does-a-user-need-to-)
+  * [My hub bot says it cannot listen on the IPV6 port](#my-hub-bot-says-it-cannot-listen-on-the-ipv6-port)
+  * [How can I make a bot remove itself?](#how-can-i-make-a-bot-remove-itself-)
+  * [How come the 2nd hub does not send the userfile to the first?](#how-come-the-2nd-hub-does-not-send-the-userfile-to-the-first-)
+  * [My hub userfile is gone/deleted, how can I fix?](#my-hub-userfile-is-gone-deleted--how-can-i-fix-)
+  * [Why can't I run command X from a leaf/hub?](#why-can-t-i-run-command-x-from-a-leaf-hub-)
+  * [How do I change a bot's irc nickname?](#how-do-i-change-a-bot-s-irc-nickname)
+  * [What do the colors mean in .bottree?](#what-do-the-colors-mean-in-bottree-)
+
+[//]: # (http://ecotrust-canada.github.io/markdown-toc/')
+
 If you have a new question, enter it on this page and leave the Answer: section blank. Someone will eventually add text that provides an answer. At least, that's the theory... 
 
 ----
@@ -250,7 +288,8 @@ You have 2 options:
 There is a separation of commands for hub and leaf bots. The commands are different. See **.help** on both for a listing of commands.
 
 ----
-#### How do I change a bot's irc nickname?   Use **botset**.
+#### How do I change a bot's irc nickname?
+Use **botset**.
 ```
 .botset <bot> nick <ircnick>
 ```
