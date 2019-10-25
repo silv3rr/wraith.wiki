@@ -26,3 +26,4 @@
 |[[http://wraith.botpack.net/wiki/Documentation]] (empty)|[[Documentation]] (**repo**)
 |[[http://wraith.botpack.net/wiki/Contributing]]|[[Contributing]] (**repo**)
 ||[[ReleaseNotes]] (**repo**)
+|[[http://wraith.botpack.net/wiki/]] (**?**)|[[Components]] (**?**) | Error message
