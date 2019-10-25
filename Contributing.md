@@ -1,1 +1,1 @@
-[CONTRIBUTING](../../blob/master/CONTRIBUTING.md)
+[CONTRIBUTING](../blob/master/CONTRIBUTING.md)
