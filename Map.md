@@ -13,13 +13,13 @@
 |[[http://wraith.botpack.net/wiki/Features]]|[[Features]] (**repo**)|Wraith Features
 |[[http://wraith.botpack.net/wiki/FrequentlyAskedQuestions]]|[[FrequentlyAskedQuestions]]
 |[[http://wraith.botpack.net/wiki/GettingStarted]]|[[GettingStarted]]
-|[[http://wraith.botpack.net/wiki/Groups]]|**TODO**
+|[[http://wraith.botpack.net/wiki/Groups]]|[[Groups]]
 |[[http://wraith.botpack.net/wiki/Homechan]]|[[Homechan]]
 |[[http://wraith.botpack.net/wiki/HubSetup]]|[[HubSetup]]
 |[[http://wraith.botpack.net/wiki/PackConfig]]|[[PackConfig]]
 |[[http://wraith.botpack.net/wiki/PackConfigExample]]|[[PackConfigExample]]|Releases
 |[[http://wraith.botpack.net/wiki/Updating]]|[[Updating]]
-|[[http://wraith.botpack.net/wiki/WhoisRestrictions]]|**TODO**
+|[[http://wraith.botpack.net/wiki/WhoisRestrictions]]|[[WhoisRestrictions]]
 |||
 |||
 |||
