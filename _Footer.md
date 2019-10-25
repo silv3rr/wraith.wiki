@@ -1,1 +1,1 @@
-_local mirror from trac at http://wraith.botpack.net to ensure future availability_
+_GitHub mirror from trac at http://wraith.botpack.net to ensure future availability_
