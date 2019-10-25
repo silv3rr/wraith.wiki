@@ -26,7 +26,7 @@
  ```
   * If you have not already initialized your binary do so now.
     * Initialize binary with your PackConfig file
-    1. ./wraith -Q
+  1. ./wraith -Q
       * Paste in pack config
   * Run the binary with the **-C** option to configure bots
   ```
@@ -36,21 +36,21 @@
   ```
    Enter your binary password:
   ```
- * Simply enter the BINARYPASS that you defined in your PackConfig before it was hashed.
+ * Simply enter the BINARYPASS that you defined in your [[PackConfig]] before it was hashed.
 
-### = Config Editor=
+### Config Editor
  * In the config you will add all bots that will run **on that shell only.**
- * Hubs should have separate binaries. They will know they are a hub if you use the same nick as you put into your PackConfig.
+ * Hubs should have separate binaries. They will know they are a hub if you use the same nick as you put into your [[PackConfig]].
 
   * You will be presented with a file (in the editor you specified) in the format of BotConfig.
-    1. Fill out (see BotConfig).
+  1. Fill out (see [[BotConfig]]).
       * You can ignore most of the file and just add your bots at the top:
      ```
      botnick ip vhost
      botnick2 * +vhost ipv6:ip:here
      ```
-    2. Save + exit. (pico/nano: CTRL+X, y, ENTER) (vi[m]: hit ESC, type **:wq**)
-    3. Run binary! (**./wraith**)
+  2. Save + exit. (pico/nano: CTRL+X, y, ENTER) (vi[m]: hit ESC, type **:wq**)
+  3. Run binary! (**./wraith**)
 
  * The binary will automatically crontab itself.
  * All bots will be spawned into the background automatically, in their own process.
