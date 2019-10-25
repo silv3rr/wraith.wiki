@@ -1,5 +1,3 @@
-# Compiling
-
 ## PackConfig 
   You should have generated a pack.cfg according to [[PackConfig]].
 
