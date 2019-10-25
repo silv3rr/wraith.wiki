@@ -1,7 +1,3 @@
-# Groups
-
-[[PageOutline(1-4,,)]]
-
 ## Configuring groups
 
 By default, all bots, and channels, are in the group **main**, this is configured via **.set groups** and **.chanset default groups**. To customize groups for a bot, use **botset** as shown below.
