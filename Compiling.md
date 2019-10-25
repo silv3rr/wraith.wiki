@@ -4,7 +4,7 @@
   You should have generated a pack.cfg according to [[PackConfig]].
 
 ## Proper build process
-  You only need to compile once per operating system for every release; you only need to compile ***1*** time for Linux and ***1*** time for FreeBSD. You copy these binaries to a webserver, or your own PC, and download/upload them to each server when you want to setup a new bot. Setting up bots in the binary remotely is not needed and can in fact be more confusing. You would only recompile when a new version comes out, or you want to change your hubs and update, or are patching the source and want to update. See also: [wiki:Updating]
+  You only need to compile once per operating system for every release; you only need to compile ***1*** time for Linux and ***1*** time for FreeBSD. You copy these binaries to a webserver, or your own PC, and download/upload them to each server when you want to setup a new bot. Setting up bots in the binary remotely is not needed and can in fact be more confusing. You would only recompile when a new version comes out, or you want to change your hubs and update, or are patching the source and want to update. See also: [[Updating]]
 
 # One time per operating system and version
 1.  Compile
