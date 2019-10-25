@@ -1,4 +1,4 @@
-[[PageOutline(2,Quick Index,pullout)]]
+
 # Wraith
  Also see GettingStarted and [[Contributing]]
 
