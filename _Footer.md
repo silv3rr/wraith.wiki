@@ -1,1 +1,1 @@
-_GitHub mirror from trac at http://wraith.botpack.net to ensure future availability_
+_Page was mirrored from trac at http://wraith.botpack.net_
