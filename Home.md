@@ -27,7 +27,7 @@ Also see our other [Mailing Lists](wiki:MailingLists)
 ## Planned milestones
 [[PlannedMilestones]]
 
-**Need shell or hub hosting for your bot? Use coupon wraith at (Xzibition)[http://www.xzibition.com/shells.php] for 30% off**
+**Need shell or hub hosting for your bot? Use coupon wraith at [Xzibition](http://www.xzibition.com/shells.php) for 30% off**
 
 ## Wiki pages
  *  [[Documentation]]
