@@ -1,5 +1,3 @@
-# Updating
-
 Updating is very simple and straight forward.
 
 You should always have a **backup client** opped in all of your channels just in case the upgrade goes bad.
