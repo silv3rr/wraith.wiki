@@ -10,15 +10,15 @@ This guide assumes that you are using pre-compiled binaries. If you are compilin
  * See also [wiki:GettingStarted#MakingBinaries]
  * The PackConfig syntax may have changed, please review PackConfig and update yours if necesary.
  * Download the latest [wiki:Download source code] and [wiki:Compiling Compile] or simply [wiki:Download download pre-compiled binaries] for each operating system you plan to use. (Linux/FreeBSD)
- * ================================== REQUIRED ===================================
- * ================================== REQUIRED ===================================
- * ================================== REQUIRED ===================================
+ * ================ REQUIRED =================
+ * ================ REQUIRED =================
+ * ================ REQUIRED =================
  * **Initialize each binary with your PackConfig file. (You can only initialize binaries on the same system they are for. You may need to do some uploading/downloading here between shells to initialize all needed binaries)**
   1. ./wraith -Q
    * Paste in pack config
- * ================================== REQUIRED ===================================
- * ================================== REQUIRED ===================================
- * ================================== REQUIRED ===================================
+ * ================ REQUIRED =================
+ * ================ REQUIRED =================
+ * ================ REQUIRED =================
 
 ## Updating
  * If updating from a version before 1.2.16: Kill off and remove crontab of all althubs. After all leaf bots are updated, you can start the althubs back up and let them update as well.
