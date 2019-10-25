@@ -18,7 +18,7 @@ You can also follow us on twitter under [wraithbotpack](http://twitter.com/wrait
 
 For official release announcements send an email to: wraith-announce-subscribe@botpack.net
 
-Also see our other [Mailing Lists](wiki:MailingLists)
+Also see our other [[Mailing Lists]]
 
 ## Current Stable Version
 ~~[milestone:1.4.8](milestone:1.4.8)~~ (Crossed out just means it has been released)
