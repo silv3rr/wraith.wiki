@@ -4,7 +4,10 @@
 
  If you have not read the entire [[Security]] page, you really need to, or you will be sorry.
 
-**For official release announcements send an email to: wraith-announce-subscribe@botpack.net**
+**For official release announcements send an email to: wraith-announce-subscribe@`...`**
+
+Where `...` = botpack.net
+
 ## Releases
 * [1.4.9 ChangeLog](https://github.com/wraith/wraith/blob/v1.4.9/doc/UPDATES.md)
 * [1.3.5 ChangeLog](http://github.com/wraith/wraith/raw/v1.3.5/doc/UPDATES)
