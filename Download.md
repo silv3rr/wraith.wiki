@@ -63,20 +63,20 @@ Where `...` = botpack.net
   This is the next maintenance release in testing. All changes in **maint** are highly tested and considered production ready.
   * **Please note this is still a development/testing branch, if you are not sure, use Release.**
   * This is the '[maint](http://github.com/wraith/wraith/tree/maint)' branch from git.
-  * [ChangeLog](http://github.com/wraith/wraith/raw/maint/doc/UPDATES)
+  * [ChangeLog](http://github.com/wraith/wraith/raw/maint/doc/UPDATES.md)
 
 ### Stable (Next Feature release)
 
   This is the next feature release in testing. All changes in **stable** are highly tested and considered production ready.
   * **Please note this is still a development/testing branch, if you are not sure, use Release.**
   * This is the '[master](http://github.com/wraith/wraith)' branch from git.
-  * [ChangeLog](http://github.com/wraith/wraith/raw/master/doc/UPDATES)
+  * [ChangeLog](http://github.com/wraith/wraith/raw/master/doc/UPDATES.md)
 
 ### Devel (Unstable)
 
   This is the bleeding edge of new changes. All changes in **devel** are considered **unstable** and may or may not be included in the next release.  
   * This is the '[next](http://github.com/wraith/wraith/tree/next)' branch from git.
-  * [ChangeLog](http://github.com/wraith/wraith/raw/next/doc/UPDATES)
+  * [ChangeLog](http://github.com/wraith/wraith/raw/next/doc/UPDATES.md)
 
 ## Pre-Compiled Binaries (Recommended)
   * See GettingStarted for setup guide.
