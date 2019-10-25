@@ -10,7 +10,7 @@
 |[[http://wraith.botpack.net/wiki/Components]]|**TODO**
 |[[http://wraith.botpack.net/wiki/CookieOps]]|**TODO**|Explanation
 |[[http://wraith.botpack.net/wiki/Debugging]]|**TODO**|Debugging Guide
-|[[http://wraith.botpack.net/wiki/Features]]|[Features](FEATURES.md) (**repo**)|Wraith Features
+|[[http://wraith.botpack.net/wiki/Features]]|[[Features]] (**repo**)|Wraith Features
 |[[http://wraith.botpack.net/wiki/FrequentlyAskedQuestions]]|[[FrequentlyAskedQuestions]]
 |[[http://wraith.botpack.net/wiki/GettingStarted]]|[[GettingStarted]]
 |[[http://wraith.botpack.net/wiki/Groups]]|**TODO**
