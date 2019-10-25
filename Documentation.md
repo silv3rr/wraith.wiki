@@ -1,5 +1,3 @@
-Local mirror from trac at http://wraith.botpack.net to ensure future availability
-
 #### Go back to [[Home]]
 
 ### [[Documentation]]
