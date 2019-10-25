@@ -1,1 +1,1 @@
-[CONTRIBUTING](/silv3rr/wraith/blob/master/CONTRIBUTING.md)
+[CONTRIBUTING](../../blob/master/CONTRIBUTING.md)
