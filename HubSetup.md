@@ -1,5 +1,3 @@
-# Hub Setup
-
 ## A few points/rules about hubs
 1. Hubs do **not** connect to IRC.
 1. Hubs are hard-coded into all binaries. They must be specified in PackConfig.
