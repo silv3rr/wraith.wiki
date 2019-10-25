@@ -1,7 +1,4 @@
-#### Go to [[Home]]
-
-### [[Documentation]]
-
+* [[Home]]
 * [[BotConfig]]
 * [[BotSetup]] Bot setup guide
 * [[BotnetSetup]] Setting up your botnet
