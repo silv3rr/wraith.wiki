@@ -1,17 +1,17 @@
 # Setting up your botnet
 
-  Also see GettingStarted
+  Also see [[GettingStarted]]
 
   **Read this guide all the way through before doing anything to get a better understanding.**
 
 ## Setup your hubs
 
- 1. Setup hubs according to HubSetup
+ 1. Setup hubs according to [[HubSetup]]
 
 ## Login to your hub for the first time
- * Telnet into the main hub using the dns and port you specified in PackConfig.
-   1. Enter your username which you selected in PackConfig when you see a blank line.
-   1. Enter the password defined from PackConfig when asked.
+ * Telnet into the main hub using the dns and port you specified in [[PackConfig]].
+   1. Enter your username which you selected in [[PackConfig]] when you see a blank line.
+   1. Enter the password defined from [[PackConfig]] when asked.
    1. You will be presented with a lot of scroll during your first login, be sure to look for your initial SecPass and record that somewhere for safe keeping.
 
 ## Set up leaf bots
