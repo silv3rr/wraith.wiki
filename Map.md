@@ -1,4 +1,4 @@
-# Pages on trac and GitHub
+### Pages on trac and GitHub
 
 |trac|GitHub||
 |:---|:-----|:-|
