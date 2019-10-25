@@ -21,7 +21,7 @@ For official release announcements send an email to: wraith-announce-subscribe@b
 Also see our other [Mailing Lists](wiki:MailingLists)
 
 ## Current Stable Version
-<strike>[milestone:1.4.8](milestone:1.4.8)</strike> (Crossed out just means it has been released)
+~~[milestone:1.4.8](milestone:1.4.8)~~ (Crossed out just means it has been released)
 
 
 ## Planned milestones
