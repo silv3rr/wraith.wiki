@@ -4,7 +4,7 @@
 
  Wraith binaries are 'initialized' with a PackConfig and can never be re-initialized. This binds the binary to your botnet. After the binary is initialized, you configure its BotConfig to tell the binary what bots and vhosts it should use from that shell.
 
- From there, you can control your entire botnet via telnetting directly to a HUB. You can also .relay to a hub via a leaf bot, and get on a (+c chathub) leaf bot via DCC chat. Once on a hub, most commands control the net as a whole. For example, '''+chan''', '''+user''' and '''chanset''' will automatically sync all changes with all other bots on the botnet. Controlling individual bots can be achieved with '''botcmd.''' All commands are documented in '''help.'''
+ From there, you can control your entire botnet via telnetting directly to a HUB. You can also .relay to a hub via a leaf bot, and get on a (+c chathub) leaf bot via DCC chat. Once on a hub, most commands control the net as a whole. For example, **+chan**, **+user** and **chanset** will automatically sync all changes with all other bots on the botnet. Controlling individual bots can be achieved with **botcmd.** All commands are documented in **help.**
 
 
 # Configure a PackConfig
