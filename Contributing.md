@@ -1,1 +1,1 @@
-[CONTRIBUTING](../blob/master/CONTRIBUTING.md)
+Goto [CONTRIBUTING.md](../blob/master/CONTRIBUTING.md) in repo
