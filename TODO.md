@@ -1,5 +1,7 @@
-|GitHub|trac||
-|:-----|:---|:----|
+# Pages on trac and GitHub
+
+|trac|GitHub||
+|:---|:-----|:-|
 |[WikiStart](http://wraith.botpack.net/wiki/WikiStart)|[[Home]]
 |[BotConfig](http://wraith.botpack.net/wiki/BotConfig)|[[BotConfig]]
 |[BotSetup](http://wraith.botpack.net/wiki/BotSetup)|[[BotSetup]]|Bot setup guide
