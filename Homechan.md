@@ -1,5 +1,3 @@
-# Homechan
-
 ## What is it?
   * To op on your bots, a user must be in the home channel.
   * Chathub bots support msging them a secret cmd to get an invite to the home channel (without pass)
