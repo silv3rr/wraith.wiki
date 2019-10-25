@@ -1,5 +1,5 @@
 - [General](#general)
-  * [When will the ''next'' release be ready?](#when-will-the---next---release-be-ready-)
+  * [When will the _next_ release be ready?](#when-will-the---next---release-be-ready-)
   * [Is wraith a rootkit, DoS tool/bot, or malicious software?](#is-wraith-a-rootkit--dos-tool-bot--or-malicious-software-)
   * [Does wraith support TCL?](#does-wraith-support-tcl-)
   * [Why ''wraith''?](#why---wraith---)
@@ -40,7 +40,7 @@ If you have a new question, enter it on this page and leave the Answer: section 
 
 ----
 ### General
-#### When will the ''next'' release be ready? 
+#### When will the _next_ release be ready? 
 See the roadmap.
 
 ----
