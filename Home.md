@@ -1,17 +1,17 @@
 ## Welcome to the Wraith IRC Bot official project site.
 
-### About
+## About
 Wraith is an open source [IRC](http://en.wikipedia.org/wiki/Internet_Relay_Chat) [bot](http://en.wikipedia.org/wiki/IRC_bot) written in C++.  It has been in development since late 2003.  It is based on [Eggdrop](http://www.eggheads.org) 1.6.12 but has since evolved into something much different at its core.
 
-#### Goals
+### Goals
 Wraith aims to be a secure and easy to setup and manage botnet, compared to eggdrop. A botnet can be setup in a matter of minutes and updated later with 1 command.  Leaf bots save no files locally, but rather store configuration in their own binary.  Hubs do not connect to IRC, and keep a local encrypted copy of the userfile.  It is meant for use on IRC servers without services as a means of protecting an IRC channel from takeover, and easily controlling channels.  Please see the [wiki:Features features page] for a full list as well as the [FAQ](wiki:FrequentlyAskedQuestions).
 
 Wraith can be setup on FreeBSD, Linux, OpenBSD and !OpenSolaris shells. It does not support modules or TCL currently.
 
-### Getting Started
+## Getting Started
 **To get started please see [GettingStarted](GettingStarted)**
 
-### Development
+## Development
 To contribute please see our [wiki:Contributing] guide.
 
 You can also follow us on twitter under [wraithbotpack](http://twitter.com/wraithbotpack)
@@ -20,22 +20,22 @@ For official release announcements send an email to: wraith-announce-subscribe@b
 
 Also see our other [Mailing Lists](wiki:MailingLists)
 
-### Current Stable Version
+## Current Stable Version
 <strike>[milestone:1.4.8](milestone:1.4.8)</strike> (Crossed out just means it has been released)
 
 
-### Planned milestones
+## Planned milestones
 [[PlannedMilestones]]
 
 **Need shell or hub hosting for your bot? Use coupon wraith at (Xzibition)[http://www.xzibition.com/shells.php] for 30% off**
 
-### Wiki pages
- *  [wiki:Documentation]
- *  FrequentlyAskedQuestions
- *  AuthSystem
- *  BotConfig
- *  BotnetSetup
- *  BotSetup
- *  PackConfig
- *  [wiki:Updating]
- *  [wiki:Contributing]
+## Wiki pages
+ *  [[Documentation]]
+ *  [[FrequentlyAskedQuestions]]
+ *  [[AuthSystem]]
+ *  [[BotConfig]]
+ *  [[BotnetSetup]]
+ *  [[BotSetup]]
+ *  [[PackConfig]]
+ *  [[Updating]]
+ *  [[Contributing]]
