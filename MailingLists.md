@@ -1,5 +1,3 @@
-# Mailing Lists
-
 ## Lists
 |List|Description|Volume|~~Gmane~~|
 |:---|:----------|:-----|:--------|
