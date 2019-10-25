@@ -1,1 +1,1 @@
-See [FEATURES.md](../wraith/blob/master/FEATURES.md)
+See [FEATURES.md](../blob/master/FEATURES.md)
