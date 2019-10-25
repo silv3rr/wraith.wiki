@@ -1,4 +1,4 @@
-#### Go back to [[Home]]
+#### Go to [[Home]]
 
 ### [[Documentation]]
 
