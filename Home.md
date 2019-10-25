@@ -16,7 +16,7 @@ To contribute please see our [[Contributing]] guide.
 
 You can also follow us on twitter under [wraithbotpack](http://twitter.com/wraithbotpack)
 
-For official release announcements send an email to: wraith-announce-subscribe@@`...`
+For official release announcements send an email to: wraith-announce-subscribe@`...`
 
 Where `...` = botpack.net
 
