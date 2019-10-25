@@ -3,7 +3,7 @@
 # Releases
 
 ## 1.3
- * PackConfig
+ * [[PackConfig]]
 ```
 PACKNAME mypackname
 BINARYPASS +dURT8$6e8e5b2448356bb48f642dd18115aaaaca7b6dcb
