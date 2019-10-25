@@ -1,6 +1,6 @@
 Welcome to the wraith wiki!
 
-Mirror from trac at http://wraith.botpack.net to ensure future availability
+Local mirror from trac at http://wraith.botpack.net to ensure future availability
 
 [/wiki/Documentation](http://wraith.botpack.net/wiki/Documentation)
 
