@@ -5,7 +5,7 @@
   * [Why _wraith_?](#why-wraith)
   * [What do you get if you multiply six by nine?](#what-do-you-get-if-you-multiply-six-by-nine)
 - [Operating](#operating)
-  * [The binary won't run on 64-bit](#the-binary-won-t-run-on-64-bit)
+  * [The binary won't run on 64-bit](#the-binary-wont-run-on-64-bit)
   * [Why do the bots punish me if I am +n or +a or a perm owner? Shouldn't those flags be exempt or there be an option to make us exempt?](#why-do-the-bots-punish-me-if-i-am--n-or--a-or-a-perm-owner--shouldn-t-those-flags-be-exempt-or-there-be-an-option-to-make-us-exempt)
   * [Why do bots kick people as if they were banned when they clearly are not?](#why-do-bots-kick-people-as-if-they-were-banned-when-they-clearly-are-not)
   * [Why do the bots flood with "!!! OVER MAXIMUM MODE QUEUE" in the partyline?](#why-do-the-bots-flood-with-over-maximum-mode-queue--in-the-partyline)
