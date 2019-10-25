@@ -1,6 +1,8 @@
-### Local mirror from trac at http://wraith.botpack.net to ensure future availability
+Local mirror from trac at http://wraith.botpack.net to ensure future availability
 
-### [/wiki/Documentation](http://wraith.botpack.net/wiki/Documentation)
+### Back to [[Home]]
+
+### [[Documentation]]
 
 * [BotConfig](http://wraith.botpack.net/wiki/BotConfig)
 * [BotSetup](http://wraith.botpack.net/wiki/BotSetup) Bot setup guide
