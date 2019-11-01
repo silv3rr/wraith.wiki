@@ -20,10 +20,9 @@ Now recreate the bug however you can.
 When the bot crashes or bugs out, copy out the screen for use in the ticket. I would prefer about 15 lines before the bug and everything after.
 
 In the ticket, you will need to format like this to be able to have it look correct:
-```
+````
 ```
  paste into here.
  You need the ``` and ``` surrounding the paste, on separate lines as shown.
 ```
-```
-
+````
