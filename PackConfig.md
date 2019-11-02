@@ -1,3 +1,5 @@
-### This content was mirrored locally and is available from [GitHub Pages](../../wraith/settings/pages/status)
+### This content was mirrored and is available from GitHub Pages:
+* [https://wraith.github.io/wraith](https://wraith.github.io/wraith)
+* [https://silver.github.io/wraith](https://silver.github.io/wraith)
 
 **Also see a working example at [[PackConfigExample]]**
