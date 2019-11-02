@@ -2,9 +2,10 @@ The [[AuthSystem]] is a system for securely logging into a botnet or for securel
 
 ---
 
-* [auth.html](../blob/master/mirror.shatow.net/wraith/auth.html)
-* [[http://mirror.shatow.net/wraith/auth.html]] 
-* [[http://wraith.botpack.net/wiki/AuthSystem]]
+### This content was mirrored and is available from GitHub Pages:
+
+* [https://wraith.github.io/wraith](https://wraith.github.io/wraith)
+* [https://silv3rr.github.io/wraith](https://silver.github.io/wraith)
 
 ---
 
