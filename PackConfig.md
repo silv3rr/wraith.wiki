@@ -1,9 +1,3 @@
-_**This page is not working (yet) on GitHub Wiki...** goto orginal link instead:_
-
-[[http://wraith.botpack.net/wiki/PackConfig]]
-
----
-
 **Version 1.2.16.1 (legacy release) requires an older version of this PackConfig.
 Please use: http://wraith.botpack.net/wiki/PackConfig?version=28**
 
